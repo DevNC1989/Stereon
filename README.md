@@ -73,7 +73,7 @@ Stereon es gratuito y sin anuncios. Si te gusta, puedes ayudar a que siga crecie
 ## 💬 Comunidad
 
 - 📣 **Canal de Telegram** (novedades y versiones nuevas): [t.me/stereonapp](https://t.me/stereonapp)
-- 👥 **Grupo de WhatsApp**: [únete aquí](https://chat.whatsapp.com/HnjNSbnUMDO5czRh4JSGQq)
+- 👥 **Grupo de WhatsApp**: [únete aquí](https://chat.whatsapp.com/HGG9MMu48E05w4K3p92Z8P)
 - ✉️ **Correo**: tonalixlabs@gmail.com
 
 ¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/DevNC1989/Stereon/issues) o escríbenos en Telegram.

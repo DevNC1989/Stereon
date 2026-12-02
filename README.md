@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Tonalix" width="100%">
+  <img src="assets/banner.png" alt="Stereon" width="100%">
 </p>
 
 <p align="center">
@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/DevNC1989/TonalixApp/releases/latest"><img src="https://img.shields.io/github/v/release/DevNC1989/TonalixApp?label=Descargar&style=for-the-badge&color=29A9EB" alt="Descargar"></a>
-  <a href="https://t.me/tonalixapp"><img src="https://img.shields.io/badge/Telegram-Canal-29A9EB?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://www.patreon.com/c/Tonalix"><img src="https://img.shields.io/badge/Patreon-Apoyar-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
+  <a href="https://t.me/stereonapp"><img src="https://img.shields.io/badge/Telegram-Canal-29A9EB?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://www.patreon.com/c/stereon"><img src="https://img.shields.io/badge/Patreon-Apoyar-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
 </p>
 
 ---
@@ -33,7 +33,7 @@
 - Comparte frases de una canción como tarjeta.
 
 **🎧 Sonido**
-- Ecualizador paramétrico con perillas (graves, agudos, medios, sala, amplitud) y el ajuste **Tonalix Signature**.
+- Ecualizador paramétrico con perillas (graves, agudos, medios, sala, amplitud) y el ajuste **Stereon Signature**.
 - Igualar el volumen entre canciones.
 - Transiciones suaves entre canciones (y álbumes sin cortes).
 - **Karaoke**: cambia a la pista instrumental oficial de la canción, en sincronía.
@@ -49,30 +49,30 @@
 
 ## 📥 Instalación
 
-1. Ve a [**Releases**](https://github.com/DevNC1989/TonalixApp/releases/latest) y descarga el archivo `Tonalix-vX.X.X-arm64.apk`.
+1. Ve a [**Releases**](https://github.com/DevNC1989/TonalixApp/releases/latest) y descarga el archivo `Stereon-vX.X.X-arm64.apk` (las primeras versiones se llaman `Tonalix-…`).
 2. Ábrelo en tu teléfono. Si Android lo pide, permite instalar apps desde tu navegador o tu gestor de archivos.
 3. ¡Listo!
 
 **Requisitos:** Android 8.0 o superior, procesador ARM de 64 bits (la gran mayoría de teléfonos actuales).
 
 ### 🔄 Actualizaciones
-Tonalix te avisa cuando hay una versión nueva: toca **Actualizar**, espera la descarga y luego **Instalar**. No hace falta volver a esta página.
+Stereon te avisa cuando hay una versión nueva: toca **Actualizar**, espera la descarga y luego **Instalar**. No hace falta volver a esta página.
 
 ---
 
 ## 💜 Apoya el proyecto
 
-Tonalix es gratuito y sin anuncios. Si te gusta, puedes ayudar a que siga creciendo:
+Stereon es gratuito y sin anuncios. Si te gusta, puedes ayudar a que siga creciendo:
 
 | | |
 |---|---|
-| ❤️ **Patreon** (aporte mensual) | [patreon.com/c/Tonalix](https://www.patreon.com/c/Tonalix) |
-| ☕ **Ko-fi** | [ko-fi.com/tonalix](https://ko-fi.com/tonalix) |
+| ❤️ **Patreon** (aporte mensual) | [patreon.com/c/stereon](https://www.patreon.com/c/stereon) |
+| ☕ **Ko-fi** | [ko-fi.com/stereon](https://ko-fi.com/stereon) |
 | 💳 **PayPal** | [paypal.me/ElectropolisSV](https://paypal.me/ElectropolisSV) |
 
 ## 💬 Comunidad
 
-- 📣 **Canal de Telegram** (novedades y versiones nuevas): [t.me/tonalixapp](https://t.me/tonalixapp)
+- 📣 **Canal de Telegram** (novedades y versiones nuevas): [t.me/stereonapp](https://t.me/stereonapp)
 - 👥 **Grupo de WhatsApp**: [únete aquí](https://chat.whatsapp.com/HGG9MMu48E05w4K3p92Z8P)
 - ✉️ **Correo**: tonalixlabs@gmail.com
 
@@ -82,7 +82,7 @@ Tonalix es gratuito y sin anuncios. Si te gusta, puedes ayudar a que siga crecie
 
 ## 📄 Licencia y créditos
 
-Tonalix se distribuye bajo la licencia **GNU GPL v3.0**.
+Stereon se distribuye bajo la licencia **GNU GPL v3.0**.
 
 Está construido sobre el trabajo de proyectos de código abierto, a los que agradecemos:
 - [Metrolist](https://github.com/mostafaalagamy/Metrolist), base de la app.
@@ -91,7 +91,7 @@ Está construido sobre el trabajo de proyectos de código abierto, a los que agr
 - Las fuentes de letras [LRCLIB](https://lrclib.net), entre otras.
 - [radio-browser.info](https://www.radio-browser.info), directorio de radios en vivo.
 
-> **Aviso:** Tonalix no está afiliado, asociado ni respaldado por YouTube, Google ni ninguna otra plataforma mencionada. Todos los nombres, marcas y contenidos pertenecen a sus respectivos dueños.
+> **Aviso:** Stereon no está afiliado, asociado ni respaldado por YouTube, Google ni ninguna otra plataforma mencionada. Todos los nombres, marcas y contenidos pertenecen a sus respectivos dueños.
 
 ---
 

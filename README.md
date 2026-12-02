@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DevNC1989/TonalixApp/releases/latest"><img src="https://img.shields.io/github/v/release/DevNC1989/TonalixApp?label=Descargar&style=for-the-badge&color=29A9EB" alt="Descargar"></a>
+  <a href="https://github.com/DevNC1989/Stereon/releases/latest"><img src="https://img.shields.io/github/v/release/DevNC1989/Stereon?label=Descargar&style=for-the-badge&color=29A9EB" alt="Descargar"></a>
   <a href="https://t.me/stereonapp"><img src="https://img.shields.io/badge/Telegram-Canal-29A9EB?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://www.patreon.com/c/stereon"><img src="https://img.shields.io/badge/Patreon-Apoyar-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
 </p>
@@ -49,7 +49,7 @@
 
 ## 📥 Instalación
 
-1. Ve a [**Releases**](https://github.com/DevNC1989/TonalixApp/releases/latest) y descarga el archivo `Stereon-vX.X.X-arm64.apk` (las primeras versiones se llaman `Tonalix-…`).
+1. Ve a [**Releases**](https://github.com/DevNC1989/Stereon/releases/latest) y descarga el archivo `Stereon-vX.X.X-arm64.apk` (las primeras versiones se llaman `Tonalix-…`).
 2. Ábrelo en tu teléfono. Si Android lo pide, permite instalar apps desde tu navegador o tu gestor de archivos.
 3. ¡Listo!
 
@@ -76,7 +76,7 @@ Stereon es gratuito y sin anuncios. Si te gusta, puedes ayudar a que siga crecie
 - 👥 **Grupo de WhatsApp**: [únete aquí](https://chat.whatsapp.com/HnjNSbnUMDO5czRh4JSGQq)
 - ✉️ **Correo**: tonalixlabs@gmail.com
 
-¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/DevNC1989/TonalixApp/issues) o escríbenos en Telegram.
+¿Encontraste un error o tienes una idea? Abre un [issue](https://github.com/DevNC1989/Stereon/issues) o escríbenos en Telegram.
 
 ---
 

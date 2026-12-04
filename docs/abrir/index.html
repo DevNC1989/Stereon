@@ -62,11 +62,10 @@
 <body>
 <main class="card">
   <div class="logo">S</div>
-  <h1 id="title">Te compartieron música</h1>
-  <p id="text">Estamos abriendo Stereon para que la escuches…</p>
-  <a id="open" class="btn primary" href="#">Abrir en Stereon</a>
-  <a id="download" class="btn secondary" href="https://github.com/DevNC1989/Stereon/releases/latest">Descargar Stereon</a>
-  <div id="note" class="note">¿Aún no tienes Stereon? Es gratis para Android.</div>
+  <h1 id="title">¡Te compartieron música!</h1>
+  <p id="text">Te compartieron música desde Stereon, pero no la tienes en tu celular. Instala la app para escuchar tu música.</p>
+  <a id="download" class="btn primary" href="https://github.com/DevNC1989/Stereon/releases/latest">Descarga Stereon</a>
+  <div id="note" class="note">Cuando termine la descarga, abre el archivo y toca <b>Instalar</b>. Como Stereon no viene de la Play Store, tu celular te pedirá permiso la primera vez.</div>
 </main>
 <script>
 (function () {
@@ -82,13 +81,12 @@
   }
   var path = host + (id ? "/" + encodeURIComponent(id) : "");
   var isAndroid = /android/i.test(navigator.userAgent);
-  var openBtn = document.getElementById("open");
   var downloadBtn = document.getElementById("download");
 
   if (!isAndroid) {
     document.getElementById("text").textContent =
-      "Stereon es para Android. Abre este enlace desde tu celular Android para escucharla.";
-    openBtn.classList.add("hidden");
+      "Stereon es para Android. Abre este enlace desde tu celular Android para escuchar tu música.";
+    document.getElementById("note").classList.add("hidden");
   }
 
   // The newest APK, straight to the download (the release page if GitHub doesn't answer).
@@ -108,12 +106,7 @@
     // Installed: Stereon opens on the song. Not installed: Android goes to the download.
     var intent = "intent://" + path + "#Intent;scheme=stereon;package=" + PACKAGE +
       ";S.browser_fallback_url=" + encodeURIComponent(apk) + ";end";
-    openBtn.href = intent;
     location.replace(intent);
-    setTimeout(function () {
-      document.getElementById("text").textContent =
-        "Si Stereon no se abrió, toca el botón. Si aún no la tienes, descárgala gratis.";
-    }, 1800);
   });
 })();
 </script>

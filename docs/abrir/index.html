@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stereon</title>
+<meta name="description" content="Escucha esta música en Stereon">
+<meta property="og:title" content="Escucha esto en Stereon">
+<meta property="og:description" content="Ábrelo en Stereon o descárgala gratis para Android">
+<meta name="theme-color" content="#0B0B12">
+<style>
+  :root { --cyan: #33E1FF; --violet: #A66BFF; --bg: #07070D; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(60vmax 60vmax at 15% 10%, rgba(51,225,255,.16), transparent 60%),
+      radial-gradient(60vmax 60vmax at 90% 90%, rgba(166,107,255,.20), transparent 60%),
+      var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%; max-width: 380px; text-align: center;
+    padding: 32px 24px 26px;
+    border-radius: 28px;
+    background: rgba(14,14,24,.78);
+    border: 1.5px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+    box-shadow: 0 0 28px rgba(51,225,255,.18), 0 0 44px rgba(166,107,255,.14);
+    opacity: 0; transform: translateY(14px);
+    animation: in 900ms ease-out forwards;
+  }
+  .card::before {
+    content: ""; position: absolute; inset: -1.5px; border-radius: 29px; z-index: -1;
+    background: linear-gradient(135deg, var(--cyan), var(--violet));
+  }
+  @keyframes in { to { opacity: 1; transform: none; } }
+  .logo {
+    width: 72px; height: 72px; margin: 0 auto 16px; border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px; font-weight: 800;
+    background: linear-gradient(135deg, rgba(51,225,255,.18), rgba(166,107,255,.22));
+    border: 1px solid rgba(255,255,255,.12);
+    text-shadow: 0 0 14px var(--cyan);
+  }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p { margin: 0 0 22px; color: rgba(255,255,255,.78); line-height: 1.45; font-size: 15px; }
+  a.btn {
+    display: block; width: 100%; padding: 14px 18px; margin-top: 12px;
+    border-radius: 16px; text-decoration: none; font-weight: 700; font-size: 16px;
+  }
+  .primary { color: #05050A; background: linear-gradient(135deg, var(--cyan), #5AB8FF); box-shadow: 0 0 18px rgba(51,225,255,.35); }
+  .secondary { color: #fff; border: 1.5px solid rgba(166,107,255,.75); background: rgba(166,107,255,.08); }
+  .note { margin-top: 18px; font-size: 13px; color: rgba(255,255,255,.55); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="logo">S</div>
+  <h1 id="title">Te compartieron música</h1>
+  <p id="text">Estamos abriendo Stereon para que la escuches…</p>
+  <a id="open" class="btn primary" href="#">Abrir en Stereon</a>
+  <a id="download" class="btn secondary" href="https://github.com/DevNC1989/Stereon/releases/latest">Descargar Stereon</a>
+  <div id="note" class="note">¿Aún no tienes Stereon? Es gratis para Android.</div>
+</main>
+<script>
+(function () {
+  var REPO = "DevNC1989/Stereon";
+  var PACKAGE = "com.stereon.app";
+  var RELEASES = "https://github.com/" + REPO + "/releases/latest";
+  var q = new URLSearchParams(location.search);
+  var kinds = { c: "song", a: "album", l: "playlist", r: "artist" };
+  var host = "home", id = "";
+  for (var key in kinds) {
+    var value = q.get(key);
+    if (value && /^[A-Za-z0-9_\-.]+$/.test(value)) { host = kinds[key]; id = value; break; }
+  }
+  var path = host + (id ? "/" + encodeURIComponent(id) : "");
+  var isAndroid = /android/i.test(navigator.userAgent);
+  var openBtn = document.getElementById("open");
+  var downloadBtn = document.getElementById("download");
+
+  if (!isAndroid) {
+    document.getElementById("text").textContent =
+      "Stereon es para Android. Abre este enlace desde tu celular Android para escucharla.";
+    openBtn.classList.add("hidden");
+  }
+
+  // The newest APK, straight to the download (the release page if GitHub doesn't answer).
+  function latestApk() {
+    return fetch("https://api.github.com/repos/" + REPO + "/releases/latest")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (release) {
+        var asset = release && (release.assets || []).filter(function (a) { return /\.apk$/i.test(a.name); })[0];
+        return asset ? asset.browser_download_url : RELEASES;
+      })
+      .catch(function () { return RELEASES; });
+  }
+
+  latestApk().then(function (apk) {
+    downloadBtn.href = apk;
+    if (!isAndroid) return;
+    // Installed: Stereon opens on the song. Not installed: Android goes to the download.
+    var intent = "intent://" + path + "#Intent;scheme=stereon;package=" + PACKAGE +
+      ";S.browser_fallback_url=" + encodeURIComponent(apk) + ";end";
+    openBtn.href = intent;
+    location.replace(intent);
+    setTimeout(function () {
+      document.getElementById("text").textContent =
+        "Si Stereon no se abrió, toca el botón. Si aún no la tienes, descárgala gratis.";
+    }, 1800);
+  });
+})();
+</script>
+</body>
+</html>
